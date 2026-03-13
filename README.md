@@ -1,6 +1,17 @@
 # Company-Business-System-Network-Design
+Enterprise Networking Projects/ Cisco Packet Tracer Projects
 
-Case Study and Requirements
+In the Case Study and Requirements the Base Network is 172.16.1.0 but I have use 192.168.0.0
+
+Public IP addresses are give 195.136.17.0/30, 195.136.17.4/30, 195.136.17.8/30 and 195.136.17.12/30 but I have use 103.133.254.0/30, 103.133.254.4/30, 103.133.254./30, 103.133.254.12/30.
+
+For ICT, Server Room and each depertment I have taken 256 host. So that we can increase the number of device if needed.
+
+For more information check report.
+
+SSH is enabled only for Finace and Admin.
+
+##Case Study and Requirements
 A trading floor Support center employs 600 staff. They have recently expanded and as a result, need to move to a new building. A building has been identified but has no network. This means that before they can make to move out, new network service needs to be designed and implemented in the new building. Existing Network comprises of the following elements: The new building is expected to have three floors with two departments in each for example;
 
 First floor- (Sales and Marketing Department-120 users expected, Human Resource and Logistics Department 120 users expected).
